@@ -1,5 +1,3 @@
-# Welcome to the simple-MDL wiki!
-
 ## **MDL Language Example:**
 
 **?"Mike"**
